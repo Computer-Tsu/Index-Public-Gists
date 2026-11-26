@@ -1,8 +1,13 @@
 # Public Gists Index
 | Description | Number of Files | Modified Date |
 |-------------|-----------------| ------------- |
+| [Excel Convert-Grid.md](https://gist.github.com/bb0d58321769871269574f2b6d83ee62) | 1 | 2026-09-30 |
+| [List of Top Public Time Servers](https://gist.github.com/fcad5567402611c6f6ac59128c350157) | 1 | 2026-06-20 |
+| [List of temporary email services](https://gist.github.com/23fcc34524ea040f63788e21942bf07a) | 1 | 2026-06-20 |
+| [Bookmarklets, Javascript](https://gist.github.com/cfdebeb7b971c42e773b99d0fb793b31) | 1 | 2026-05-25 |
+| [Brief Cases.md](https://gist.github.com/4cdf7e8d0e30140e71d22f157703fe49) | 5 | 2026-03-21 |
 | [Using cron in Mac OS](https://gist.github.com/9b6e2e8e2527bb9fddb4aecdd5162f5e) | 3 | 2025-01-09 |
-| [PowerShell Profiles](https://gist.github.com/fced1b2b5b522642871421349d701e0d) | 3 | 2025-10-21 |
+| [PowerShell Profiles](https://gist.github.com/fced1b2b5b522642871421349d701e0d) | 3 | 2026-11-04 |
 | [Windows registry key settings to customize Screen shots](https://gist.github.com/a4c747ac58ec82189487e84c3990c0a0) | 1 | 2025-10-21 |
 | [Win11 Classic Explorer](https://gist.github.com/a774b41901ca0f6a9a10028e9ec9ef1b) | 2 | 2024-09-04 |
 | [Script and CLI (command line) for Microsoft Windows System Restore (Protection) Points](https://gist.github.com/33142ebf325205aab5cb6b799b8bf050) | 1 | 2025-12-14 |
@@ -10,13 +15,14 @@
 | [Using special characters and symbols in documentation](https://gist.github.com/0fecd89deeb78a40eb8a251780492704) | 1 | 2025-10-21 |
 | [Working with UUID, GUID, MAC addresses](https://gist.github.com/6f60ca5c38169d262e155fb10ccc3062) | 6 | 2025-10-21 |
 | [Monitor server or IP with audible bell when offline](https://gist.github.com/66bb06c4ca3b0b9ae38042044766c1e7) | 1 | 2024-09-02 |
-| [Microsoft Remote Desktop Services shortcut key combinations](https://gist.github.com/731401953fd12ad8e955482b0ca06689) | 1 | 2024-09-02 |
+| [Microsoft Remote Desktop Services shortcut key combinations](https://gist.github.com/731401953fd12ad8e955482b0ca06689) | 1 | 2026-10-03 |
 | [HowTo Converting Windows application Installer error codes numbers return results](https://gist.github.com/6766a8cbea30e00771affcd435d7960f) | 1 | 2025-10-21 |
 | [set datestamp=20240229](https://gist.github.com/bde8827ea8d5910e909bb5bbfe41cdce) | 1 | 2024-02-28 |
-| [Enable Remote Desktop Connection on Windows](https://gist.github.com/89b2c2d24c9372152db9c66ec3393c58) | 1 | 2024-02-28 |
-| [Windows Power Config disable sleep when plugged in](https://gist.github.com/c15b8499610318c97cb96d6602bda9a5) | 1 | 2024-02-28 |
+| [Common Patches.txt](https://gist.github.com/3d21f78ec943f76ca05f3b8fbfc43544) | 2 | 2026-05-25 |
+| [Enable Remote Desktop Connection on Windows](https://gist.github.com/89b2c2d24c9372152db9c66ec3393c58) | 1 | 2026-10-13 |
+| [Windows Power Config disable sleep when plugged in](https://gist.github.com/c15b8499610318c97cb96d6602bda9a5) | 1 | 2026-09-27 |
 | [Pending Reboot Registry Keys](https://gist.github.com/d76954f4525edfa54a37452fd8b10ece) | 1 | 2024-02-28 |
-| [Unblock a downloaded file from the Internet](https://gist.github.com/f940421d28b087476d63ce49fd966399) | 2 | 2025-07-24 |
+| [Unblock a downloaded file from the Internet](https://gist.github.com/f940421d28b087476d63ce49fd966399) | 3 | 2026-05-25 |
 | [Windows Keyboard Code 19 driver](https://gist.github.com/a08ecfa460753bec8788967ee38c511d) | 2 | 2024-03-20 |
 | [Script list Windows user accounts, identify MSA or Local](https://gist.github.com/cff7bb1719b98278b5499affcf7af6ee) | 1 | 2023-12-07 |
 | [Windows WinSxS Cleanup](https://gist.github.com/2150686ff833e1f6cd00bc4345aa869b) | 1 | 2024-02-28 |
@@ -40,5 +46,5 @@
 | [Command prompt SET PROMPT for Microsoft Windows CMD](https://gist.github.com/e4d673bf61573b8d6ea1bc50a71003cd) | 3 | 2025-12-22 |
 | [Recipes for using PowerRename tool in Microsoft PowerToys](https://gist.github.com/d64569b29a491a22270628eaec8899a0) | 1 | 2025-01-13 |
 | [Protection from Internet, malware, websites, URLs](https://gist.github.com/e7d98081f6e30e8a373b439c75ef0266) | 3 | 2025-11-04 |
-| [Check for power, Internet, and other Outages](https://gist.github.com/2bcb84a82cb000fca5dcf001a7f81cd4) | 1 | 2025-11-04 |
+| [Check for power, Internet, and other Outages](https://gist.github.com/2bcb84a82cb000fca5dcf001a7f81cd4) | 1 | 2026-09-27 |
 | [Report Malware, Website](https://gist.github.com/9a82f5404196137fb8a88d3f49bf4499) | 1 | 2025-11-04 |
